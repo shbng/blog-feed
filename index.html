@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title> Math-Snack-  a math &amp; physics feed</title>
+<meta name="description" content="A personal feed of low-dimensional topology, geometry, and mathematical physics blogs." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:        #0b0b0c;
+    --bg-panel:  #131316;
+    --bg-panel-2:#0f0f11;
+    --rule:      #28282b;
+    --rule-soft: #1c1c1f;
+    --ink:       #e9e7e1;
+    --ink-dim:   #a3a19a;
+    --ink-faint: #6f6d68;
+    --chalk:     #cbb47c;
+    --chalk-dim: #8f7f57;
+    --max:       880px;
+  }
+
+  *{ box-sizing:border-box; }
+  ::selection{ background:var(--chalk); color:#0b0b0c; }
+
+  html,body{
+    margin:0; padding:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* chalk-dust texture — faint, fixed, behind everything */
+  body::before{
+    content:"";
+    position:fixed; inset:0;
+    pointer-events:none;
+    z-index:0;
+    opacity:0.05;
+    background-image:
+      radial-gradient(1px 1px at 10% 20%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 80% 60%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 40% 85%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 65% 15%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 25% 55%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 92% 35%, #fff 0, transparent 100%),
+      radial-gradient(1px 1px at 55% 70%, #fff 0, transparent 100%);
+    background-repeat:repeat;
+    background-size:400px 400px;
+  }
+
+  main{
+    position:relative; z-index:1;
+    max-width:var(--max);
+    margin:0 auto;
+    padding:64px 24px 96px;
+  }
+
+  /* ---------- header ---------- */
+  header{ margin-bottom:56px; }
+  .mark{
+    display:flex; align-items:baseline; gap:14px; flex-wrap:wrap;
+  }
+  h1{
+    font-family:'Spectral', serif;
+    font-weight:600;
+    font-size:clamp(2rem, 5vw, 2.75rem);
+    letter-spacing:0.01em;
+    margin:0;
+  }
+  .tagline{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--ink-faint);
+    letter-spacing:0.04em;
+  }
+  .underline{ display:block; margin-top:10px; width:180px; height:10px; }
+  .underline path{ stroke:var(--chalk-dim); stroke-width:2; fill:none; }
+
+  .subhead{
+    margin-top:18px;
+    color:var(--ink-dim);
+    font-size:0.95rem;
+    line-height:1.6;
+    max-width:60ch;
+  }
+  .meta-row{
+    margin-top:22px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    color:var(--ink-faint);
+    display:flex; gap:18px; flex-wrap:wrap;
+  }
+
+  /* ---------- featured post ---------- */
+  .featured{
+    border:1px solid var(--rule);
+    background:linear-gradient(180deg, var(--bg-panel), var(--bg-panel-2));
+    border-radius:2px;
+    padding:36px 32px;
+    margin-bottom:64px;
+    position:relative;
+  }
+  .featured::before{
+    content:"LATEST";
+    position:absolute; top:-11px; left:28px;
+    background:var(--bg);
+    padding:0 10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.68rem;
+    letter-spacing:0.14em;
+    color:var(--chalk);
+  }
+  .featured .src{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.75rem;
+    color:var(--ink-dim);
+    margin-bottom:14px;
+  }
+  .featured .src a{ color:var(--ink-dim); }
+  .featured h2{
+    font-family:'Spectral', serif;
+    font-weight:600;
+    font-style:italic;
+    font-size:clamp(1.4rem, 3.2vw, 1.9rem);
+    line-height:1.3;
+    margin:0 0 16px;
+  }
+  .featured h2 a{ color:var(--ink); text-decoration:none; }
+  .featured h2 a:hover{ color:var(--chalk); }
+  .featured p{
+    color:var(--ink-dim);
+    line-height:1.75;
+    font-size:0.98rem;
+    margin:0 0 20px;
+  }
+  .read-more{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--chalk);
+    text-decoration:none;
+    border-bottom:1px solid var(--chalk-dim);
+    padding-bottom:2px;
+  }
+  .read-more:hover{ color:#e6d6a8; }
+
+  /* ---------- per-blog sections ---------- */
+  .sources{
+    display:grid;
+    gap:1px;
+    background:var(--rule-soft);
+    border:1px solid var(--rule-soft);
+  }
+  section.source{
+    background:var(--bg);
+    padding:32px 4px;
+  }
+  .source-head{
+    display:flex; align-items:baseline; gap:14px;
+    margin-bottom:6px;
+    flex-wrap:wrap;
+  }
+  .section-num{
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--chalk-dim);
+    font-size:0.85rem;
+  }
+  .source-head h3{
+    font-family:'Spectral', serif;
+    font-weight:600;
+    font-size:1.3rem;
+    margin:0;
+  }
+  .source-author{
+    font-size:0.8rem;
+    color:var(--ink-faint);
+    font-family:'IBM Plex Mono', monospace;
+  }
+  .topics{
+    margin:8px 0 20px;
+    display:flex; gap:8px; flex-wrap:wrap;
+  }
+  .topics span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.66rem;
+    letter-spacing:0.03em;
+    color:var(--ink-faint);
+    border:1px solid var(--rule);
+    padding:3px 8px;
+    border-radius:100px;
+  }
+  ul.posts{
+    list-style:none; margin:0; padding:0;
+  }
+  ul.posts li{
+    border-top:1px solid var(--rule-soft);
+    padding:12px 0;
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:16px;
+  }
+  ul.posts li:first-child{ border-top:none; }
+  ul.posts a{
+    color:var(--ink);
+    text-decoration:none;
+    font-size:0.94rem;
+    line-height:1.5;
+  }
+  ul.posts a:hover{ color:var(--chalk); }
+  ul.posts time{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.7rem;
+    color:var(--ink-faint);
+    white-space:nowrap;
+    flex-shrink:0;
+  }
+  .source a.homepage{
+    display:inline-block;
+    margin-top:16px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.7rem;
+    color:var(--ink-faint);
+    text-decoration:none;
+    border-bottom:1px solid var(--rule);
+  }
+  .source a.homepage:hover{ color:var(--chalk); border-color:var(--chalk-dim); }
+
+  footer{
+    margin-top:72px;
+    padding-top:24px;
+    border-top:1px solid var(--rule-soft);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    color:var(--ink-faint);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+  footer a{ color:var(--ink-faint); }
+  footer a:hover{ color:var(--chalk); }
+
+  .empty, .error{
+    color:var(--ink-dim);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.85rem;
+    padding:40px 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference){
+    .featured, section.source{ transition:none; }
+  }
+
+  :focus-visible{ outline:1px solid var(--chalk); outline-offset:3px; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="mark">
+      <h1>Math-Snack</h1>
+      <span class="tagline">/ a personal math feed</span>
+    </div>
+    <svg class="underline" viewBox="0 0 180 10"><path d="M2 6 C 30 2, 60 9, 90 5 S 150 2, 178 6"/></svg>
+    <p class="subhead">
+      Low-dimensional topology, geometry, mathematical physics and more...
+    </p>
+    <div class="meta-row">
+      <span id="updated-at">loading…</span>
+      <span id="blog-count"></span>
+    </div>
+  </header>
+
+  <div id="featured-slot"></div>
+
+  <div id="sources-slot" class="sources"></div>
+
+  <footer>
+    <span>Sources declared in <a href="./feeds.json">feeds.json</a></span>
+    <span>Built with a static fetcher — no server, no tracking</span>
+  </footer>
+
+</main>
+
+<script>
+const $ = (sel, el=document) => el.querySelector(sel);
+
+function fmtDate(iso){
+  if(!iso) return '';
+  const d = new Date(iso);
+  if(isNaN(d)) return '';
+  return d.toLocaleDateString('en-US', { year:'numeric', month:'short', day:'numeric' });
+}
+
+function timeAgo(iso){
+  if(!iso) return '';
+  const then = new Date(iso).getTime();
+  if(isNaN(then)) return '';
+  const days = Math.floor((Date.now() - then) / 86400000);
+  if(days <= 0) return 'today';
+  if(days === 1) return '1 day ago';
+  if(days < 30) return `${days} days ago`;
+  const months = Math.floor(days/30);
+  if(months < 12) return `${months} mo ago`;
+  return `${Math.floor(months/12)} yr ago`;
+}
+
+function renderFeatured(latest){
+  const slot = $('#featured-slot');
+  if(!latest){
+    slot.innerHTML = `<div class="empty">No posts found yet — run the fetcher to populate data.json.</div>`;
+    return;
+  }
+  slot.innerHTML = `
+    <article class="featured">
+      <div class="src">${latest.blog} · ${fmtDate(latest.date)}</div>
+      <h2><a href="${latest.link}" target="_blank" rel="noopener">${latest.title}</a></h2>
+      ${latest.excerpt ? `<p>${latest.excerpt}</p>` : ''}
+      <a class="read-more" href="${latest.link}" target="_blank" rel="noopener">Read the full post →</a>
+    </article>
+  `;
+}
+
+function renderSources(blogs){
+  const slot = $('#sources-slot');
+  if(!blogs || !blogs.length){
+    slot.innerHTML = `<div class="empty">No blogs configured — add entries to feeds.json.</div>`;
+    return;
+  }
+  slot.innerHTML = blogs.map((blog, i) => {
+    const num = String(i+1).padStart(2,'0');
+    const topics = (blog.topics||[]).map(t => `<span>${t}</span>`).join('');
+    const posts = (blog.posts||[]).slice(0,10).map(p => `
+      <li>
+        <a href="${p.link}" target="_blank" rel="noopener">${p.title}</a>
+        <time>${timeAgo(p.date)}</time>
+      </li>
+    `).join('') || `<li><span style="color:var(--ink-faint)">No posts fetched yet.</span></li>`;
+
+    return `
+      <section class="source">
+        <div class="source-head">
+          <span class="section-num">§${num}</span>
+          <h3>${blog.name}</h3>
+        </div>
+        <div class="source-author">${blog.author || ''}</div>
+        <div class="topics">${topics}</div>
+        <ul class="posts">${posts}</ul>
+        <a class="homepage" href="${blog.url}" target="_blank" rel="noopener">Visit blog →</a>
+      </section>
+    `;
+  }).join('');
+}
+
+fetch('./data.json', { cache: 'no-store' })
+  .then(r => { if(!r.ok) throw new Error('data.json not found'); return r.json(); })
+  .then(data => {
+    $('#updated-at').textContent = `updated ${fmtDate(data.generated_at)}`;
+    $('#blog-count').textContent = `${(data.blogs||[]).length} source${(data.blogs||[]).length===1?'':'s'}`;
+    renderFeatured(data.latest_post);
+    renderSources(data.blogs);
+  })
+  .catch(err => {
+    $('#updated-at').textContent = '';
+    $('#featured-slot').innerHTML = `<div class="error">Couldn't load data.json (${err.message}). Run scripts/fetch_feeds.py, or check that this page is being served over http(s) rather than opened as a local file.</div>`;
+  });
+</script>
+
+</body>
+</html>

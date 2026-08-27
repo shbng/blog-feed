@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Some thoughts on mathematics",
+    "author": "Tye Lidman",
+    "url": "https://tlidman.blogspot.com/",
+    "feed_url": "https://tlidman.blogspot.com/feeds/posts/default",
+    "topics": ["low-dimensional topology", "Floer homology", "gauge theory"],
+    "active": true
+  },
+  {
+    "name": "The n-Category Café",
+    "author": "John Baez, Mike Shulman, and others",
+    "url": "https://golem.ph.utexas.edu/category/",
+    "feed_url": "https://golem.ph.utexas.edu/category/atom10.xml",
+    "topics": ["category theory", "mathematical physics", "homotopy type theory"],
+    "active": true
+  },
+  {
+    "name": "Combinatorics and more",
+    "author": "Gil Kalai",
+    "url": "https://gilkalai.wordpress.com/",
+    "feed_url": "https://gilkalai.wordpress.com/feed/",
+    "topics": ["combinatorics", "convex polytopes", "geometry"],
+    "active": true
+  },
+  {
+    "name": "Not Even Wrong",
+    "author": "Peter Woit",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/",
+    "feed_url": "https://www.math.columbia.edu/~woit/wordpress/?feed=rss2",
+    "topics": ["quantum field theory", "string theory", "representation theory", "mathematical physics"],
+    "active": true
+  },
+  {
+    "name": "Azimuth",
+    "author": "John Baez",
+    "url": "https://johncarlosbaez.wordpress.com/",
+    "feed_url": "https://johncarlosbaez.wordpress.com/feed/",
+    "topics": ["mathematical physics", "category theory", "climate science", "network theory"],
+    "active": true
+  },
+  {
+    "name": "Daniel Mathews",
+    "author": "Daniel Mathews",
+    "url": "https://www.danielmathews.info/latest/",
+    "feed_url": "https://www.danielmathews.info/latest?format=rss",
+    "topics": ["low-dimensional topology", "contact geometry", "hyperbolic geometry"],
+    "active": true
+  },
+  {
+    "name": "Shtetl-Optimized",
+    "author": "Scott Aaronson",
+    "url": "https://scottaaronson.blog/",
+    "feed_url": "https://scottaaronson.blog/feed/",
+    "topics": ["quantum computing", "computational complexity", "physics", "philosophy"],
+    "active": true
+  },
+  {
+    "name": "What's new",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/",
+    "feed_url": "https://terrytao.wordpress.com/feed/",
+    "topics": ["harmonic analysis", "number theory", "pdes", "combinatorics"],
+    "active": true
+  },
+  {
+    "name": "Low Dimensional Topology",
+    "author": "Danny Calegari, Nathan Dunfield, and others",
+    "url": "https://ldtopology.wordpress.com/",
+    "feed_url": "https://ldtopology.wordpress.com/feed/",
+    "topics": ["low-dimensional topology", "hyperbolic geometry", "3-manifolds", "knot theory"],
+    "active": true
+  },
+  {
+    "name": "Lamington",
+    "author": "Henry Segerman",
+    "url": "https://lamington.wordpress.com/",
+    "feed_url": "https://lamington.wordpress.com/feed/",
+    "topics": ["3D printing", "topology", "mathematical art", "geometry"],
+    "active": true
+  },
+  {
+    "name": "Gowers's Weblog",
+    "author": "Timothy Gowers",
+    "url": "https://gowers.wordpress.com/",
+    "feed_url": "https://gowers.wordpress.com/feed/",
+    "topics": ["combinatorics", "functional analysis", "polymath", "logic"],
+    "active": true
+  },
+  {
+    "name": "Backreaction",
+    "author": "Sabine Hossenfelder",
+    "url": "https://backreaction.blogspot.com/",
+    "feed_url": "https://backreaction.blogspot.com/feeds/posts/default",
+    "topics": ["theoretical physics", "quantum mechanics", "cosmology"],
+    "active": true
+  },
+  {
+    "name": "Preposterous Universe",
+    "author": "Sean Carroll",
+    "url": "https://preposterousuniverse.com/blog/",
+    "feed_url": "https://www.preposterousuniverse.com/feed/",
+    "topics": ["cosmology", "general relativity", "quantum foundations"],
+    "active": true
+  },
+  {
+    "name": "Math3ma",
+    "author": "Tai-Danae Bradley",
+    "url": "https://www.math3ma.com/",
+    "feed_url": "https://www.math3ma.com/rss.xml",
+    "topics": ["category theory", "quantum information", "topology"],
+    "active": true
+  },
+  {
+    "name": "Secret Blogging Seminar",
+    "author": "Noah Snyder, Scott Morrison, and others",
+    "url": "https://secretbloggingseminar.wordpress.com/",
+    "feed_url": "https://secretbloggingseminar.wordpress.com/feed/",
+    "topics": ["algebraic topology", "representation theory", "quantum algebra"],
+    "active": true
+  },
+  {
+    "name": "Of Particular Significance",
+    "author": "Matt Strassler",
+    "url": "https://profmattstrassler.com/",
+    "feed_url": "https://profmattstrassler.com/feed/",
+    "topics": ["particle physics", "quantum field theory", "high-energy physics"],
+    "active": true
+  }
+]

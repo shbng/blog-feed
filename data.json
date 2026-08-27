@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-08-27T06:36:42.797196+00:00",
+  "latest_post": {
+    "title": "Waffle time feelings",
+    "link": "https://tlidman.blogspot.com/2026/08/waffle-time-feelings.html",
+    "date": "2026-08-26T13:19:02+00:00",
+    "excerpt": "There's an artist I really like in Raleigh named Keith Norval.&nbsp; His paintings are just so goofy and fill me with joy, like this one &nbsp;called \"Waffle time\".&nbsp; \"Waffle time\" always cracks me up when I see it at night, especially since I love eating breakfast for dinner.&nbsp; (I used to request breakfast for seminar dinner when I was a visiting speaker.)&nbsp; I have a different painting of his in my apartment and whenever I look at it I giggle a bit and feel both joy and wonder.&nbsp; Juanita Pinzón-Caicedo also has a great painting of his too.&nbsp;&nbsp; Math can fill me with these warm feelings too, in a variety of settings.&nbsp; Often it's the obvious \"status\" gains - proving a result I'm proud of, getting a grant, being invited to hang with the cool postdocs as a grad student, etc.&nbsp; But there's a lot of other things that bring meaningful feelings into my math world.&nbsp;&nbsp;Giving pep talks and career advice to junior folks is extremely fulfilling; late nights with math friends at a conference - math or karaoke or running - brings on giggly excitement; being connected to a (mostly) caring and fun community of people makes for a…",
+    "blog": "Some thoughts on mathematics",
+    "blog_url": "https://tlidman.blogspot.com/"
+  },
+  "blogs": [
+    {
+      "name": "Some thoughts on mathematics",
+      "author": "Tye Lidman",
+      "url": "https://tlidman.blogspot.com/",
+      "topics": [
+        "low-dimensional topology",
+        "Floer homology",
+        "gauge theory"
+      ],
+      "posts": [
+        {
+          "title": "Waffle time feelings",
+          "link": "https://tlidman.blogspot.com/2026/08/waffle-time-feelings.html",
+          "date": "2026-08-26T13:19:02+00:00",
+          "excerpt": "There's an artist I really like in Raleigh named Keith Norval.&nbsp; His paintings are just so goofy and fill me with joy, like this one &nbsp;called \"Waffle time\".&nbsp; \"Waffle time\" always cracks me up when I see it at night, especially since I love eating breakfast for dinner.&nbsp; (I used to request breakfast for seminar dinner when I was a visiting speaker.)&nbsp; I have a different painting of his in my apartment and whenever I look at it I giggle a bit and feel both joy and wonder.&nbsp; Juanita Pinzón-Caicedo also has a great painting of his too.&nbsp;&nbsp; Math can fill me with these warm feelings too, in a variety of settings.&nbsp; Often it's the obvious \"status\" gains - proving a result I'm proud of, getting a grant, being invited to hang with the cool postdocs as a grad student, etc.&nbsp; But there's a lot of other things that bring meaningful feelings into my math world.&nbsp;&nbsp;Giving pep talks and career advice to junior folks is extremely fulfilling; late nights with math friends at a conference - math or karaoke or running - brings on giggly excitement; being connected to a (mostly) caring and fun community of people makes for a…"
+        },
+        {
+          "title": "Surgery exact triangles (part 1)",
+          "link": "https://tlidman.blogspot.com/2026/08/surgery-exact-triangles-part-1.html",
+          "date": "2026-08-11T15:56:06+00:00",
+          "excerpt": "This is a series of posts outlining a proof of the surgery exact triangle in Floer homology. One of the most important features of Floer homology theories for 3-manifolds is the surgery exact triangle.&nbsp; Let me state this loosely for an arbitrary Floer homology theory $F$.&nbsp; Suppose that $K$ is a knot in a 3-manifold $Y$ with framing $\\lambda$.&nbsp; Then, there is an exact triangle&nbsp; $$&nbsp;\\ldots \\to F(Y) \\to F(Y_\\lambda(K)) \\to F(Y_{\\lambda + \\mu}(K)) \\to F(Y) \\to \\ldots&nbsp; &nbsp;$$ Here, $Y_{\\lambda}(K)$ means surgery on $K$ corresponding to the framing $\\lambda$, and $\\lambda + \\mu$ is the framing on $K$ which wraps one more time meridionally than $\\lambda$.&nbsp; (This exact triangle exists as stated, for example, in Heegaard Floer homology, monopole Floer homology, and framed instanton Floer homology.&nbsp; There are lots of variants of the surgery exact triangle in a bunch of Floer theories.)&nbsp;&nbsp;The surgery exact triangle has a bazillion applications in low-dimensional topology, including a proof of Property P and the Dehn surgery characterization of the unknot, and the majority of my papers at least implicitly depend on it some way or another.&nbsp;&nbsp; I think there's a lot of expository literature on how to use the surgery exact triangle, but…"
+        },
+        {
+          "title": "Advice on advice",
+          "link": "https://tlidman.blogspot.com/2026/06/advice-on-advice.html",
+          "date": "2026-06-02T23:51:46+00:00",
+          "excerpt": "Recently I was at a conference for graduate students that featured a panel on collaboration.&nbsp; This was super cool - I really like the idea of having some professional development panels at a conference, especially ones that I haven't seen at conferences in the past.&nbsp; There was a lot to take in, but I think there was some really good advice on collaboration.&nbsp; I had some tangential thoughts from the panel experience I wanted to share.&nbsp; Warning:&nbsp; I don't think what's written below&nbsp;may be that helpful or even cohesive, but I'm still going to post it in case it's useful for sparking&nbsp;some conversation.&nbsp; &nbsp;&nbsp; I asked a graduate student after the collaboration panel what they thought about it.&nbsp; This student explained to me that they just started research recently - collaboration was not on their mind at all.&nbsp; Why am I pointing it out?&nbsp; Often, we feel we need to be put on high alert for all things: make sure to seek out any possible opportunity to collaborate,&nbsp;don't miss out on the potential nugget of wisdom from a senior person, you can't skip this talk opportunity because you need the line item in your CV, etc.&nbsp; In fact, there's often…"
+        },
+        {
+          "title": "Contractible four-manifolds that are not Mazur-type (part 2)",
+          "link": "https://tlidman.blogspot.com/2026/04/contractible-four-manifolds-that-are_11.html",
+          "date": "2026-04-12T03:52:00+00:00",
+          "excerpt": "Back for more!&nbsp; Recall that we are interested in proving the following proposition:&nbsp; Proposition:&nbsp; There exists an irreducible, i.e. prime, homology 3-sphere which bounds a contractible 4-manifold and no bounding contractible four-manifold can be built with fewer than five handles.&nbsp;&nbsp; In the last post, we showed that it suffices to show that there is a prime homology 3-sphere that bounds a contractible 4-manifold that is *not* surgery on a knot in $S^2 \\times S^1$.&nbsp; That was because being surgery on a knot in $S^2 \\times S^1$ is equivalent to bounding a Mazur manifold, and those are the only contractible 4-manifolds with a handle decomposition with fewer than five handles.&nbsp; That's our goal.&nbsp; If you don't care about a proof of the proposition, here's a surgery picture for an example (and if you do care, use this picture as reference for the constructive proof below):&nbsp;&nbsp; We'll start the proof by giving an obstruction to a homology sphere being surgery on a knot in $S^2 \\times S^1$.&nbsp; (A more general version of this result is described here .)&nbsp;&nbsp; Lemma:&nbsp; If $Y$ is a homology sphere that is surgery on a knot in $S^2 \\times S^1$, then $\\pi_1(Y)$ is weight one, i.e. it…"
+        },
+        {
+          "title": "Contractible four-manifolds that are not Mazur-type (part 1)",
+          "link": "https://tlidman.blogspot.com/2026/04/contractible-four-manifolds-that-are.html",
+          "date": "2026-04-12T00:36:00+00:00",
+          "excerpt": "This sequence of posts was inspired by some conversations with Mike Miller Eismeier In this post, I want to talk about some contractible four-manifolds and connections with Dehn surgery .&nbsp;&nbsp; Recall that lots of homology 3-spheres bound contractible four-manifolds.&nbsp; For example, $S^3_{1/n}(K)$ bounds a contractible four-manifold if $K$ is a smoothly slice knot, as do the Brieskorn spheres $\\Sigma(3,4,5)$ and $\\Sigma(2,3,13)$.&nbsp; By a quick Euler characteristic computation, it is easy to see that every contractible four-manifold other than the four-ball requires at least three handles.&nbsp; In this sequence of posts I want to give a proof of the following goofy result (and give it some context).&nbsp; Proposition:&nbsp; There exists an irreducible, i.e. prime, homology 3-sphere which bounds a contractible 4-manifold and no bounding contractible four-manifold can be built with fewer than five handles.&nbsp; Alternatively, there are prime homology 3-spheres that bound contractible 4-manifolds which are not surgery on a knot in $S^2 \\times S^1$.&nbsp;&nbsp; My guess is someone knows a more elementary proof of this, but I wanted to write a proof of this to highlight a recent breakthrough result in group theory due to Lvzhou Chen and Yash Lodha, called the Wiegold problem.&nbsp; If I was a more thoughtful…"
+        },
+        {
+          "title": "Tools of the trade",
+          "link": "https://tlidman.blogspot.com/2025/12/tools-of-trade.html",
+          "date": "2025-12-20T22:46:00+00:00",
+          "excerpt": "It's winter break, so here's a short post.&nbsp; I am trying to spend some time doing new non-math things.&nbsp; The other day I was trying to help out with a fence repair.&nbsp; If you have spent time with me, you'd likely think that I would not know how to help someone repair a fence - if you thought that, you are indeed correct.&nbsp; I was not particularly helpful, but while I was embarrassing myself not knowing how to use a hammer, I did gain some insight into the mathematical process, which I wanted to mention here. In low-dimensional topology, as I hope to convey in this blog, it is very beneficial to have a wide range of tricks and tools.&nbsp; This includes knowing topological tools (e.g. the Montesinos trick or Kirby calculus), invariants (e.g. gauge theory, Khovanov homology), but also perspectives and connections from other fields (e.g. viewing torus knots as links of singularities of algebraic curves).&nbsp; However, knowing that hammers exist is not the same as being able to use a hammer.&nbsp; Upon quick reminder, it was pointed out to me that the back part of a hammer can be used for pulling out nails - seems simple enough.&nbsp…"
+        },
+        {
+          "title": "Excision (part 2 - annular Khovanov homology)",
+          "link": "https://tlidman.blogspot.com/2025/09/excision-part-2.html",
+          "date": "2025-09-21T10:18:00+00:00",
+          "excerpt": "In Excision part 1, we studied how Floer homology changes when we cut and reglue along a surface.&nbsp; In this post, I wanted to discuss an analogue for annular Khovanov homology.&nbsp; (As a warning, I am not an expert in Khovanov homology, and definitely not knowledgeable about annular Khovanov homology.&nbsp; Make sure to really fact check this!)&nbsp;&nbsp; First, recall that given an oriented link $L$ in $S^3$, Khovanov homology $Kh(L)$ is a bigraded vector space which categorifies the Jones polynomial.&nbsp;&nbsp;Annular Khovanov homology, $AKh$, is a *triply* graded invariant of oriented links in $D^2 \\times S^1$, developed by Asaeda-Przytycki-Sikora.&nbsp; The third grading is called the annular &nbsp;grading, and we write $AKh(L,f)$ to mean the summand in annular grading $f$.&nbsp; It's an important point that this is an invariant of the link up to isotopy in $D^2 \\times S^1$ and not up to diffeomorphism.&nbsp; In particular, you can cut along a meridional disk and reglue by a full twist to (almost always) change the isotopy type of the link.&nbsp; Annular Khovanov homology can distinguish these!&nbsp; Analogous to the fact that Floer homology can detect fibered 3-manifolds, annular Khovanov homology can detect if a link in $D^2 \\times S^1$ is a braid closure.&nbsp…"
+        },
+        {
+          "title": "Excision (part 1)",
+          "link": "https://tlidman.blogspot.com/2025/09/excision-part-1.html",
+          "date": "2025-09-20T21:17:00+00:00",
+          "excerpt": "In algebraic topology, the excision theorem is an extremely useful tool for computing homology.&nbsp; In case your algebraic topology class is ancient history, let's recall the statement: if $U \\subset V \\subset X$ are a sequence of spaces with $\\overline{U} \\subset V^\\circ$, then $$H_*(X - U, A - U) \\cong H_*(X, A).$$In other words, relative homology is unaffected by \"cutting\" out $U$.&nbsp; In Floer homology, we also have excision, which involves a different kind of cutting.&nbsp; In this post I want to discuss some aspects of Floer homology in excision.&nbsp; In the next post, I'll give proof of a similar statement in annular Khovanov homology.&nbsp;&nbsp; &nbsp; Simplest version of excision:&nbsp; First I want to state and prove an easy version of Floer excision.&nbsp;&nbsp;I'm going to write this in a way that applies in most Floer theories, so I'll use $F$ to denote an arbitrary Floer homology.&nbsp; Let $Y$ be a closed connected oriented three-manifold.&nbsp; Suppose that $x$ is a primitive element of $H_2(Y)$ which can be represented by a connected surface $S$.&nbsp; Note that this requires $b_1(Y) &gt; 0$ and that $S$ is non-separating.&nbsp; For simplicity, let's assume that $S$ has genus $g \\geq 2$.&nbsp; (There's an analogous story for…"
+        },
+        {
+          "title": "Happy Birthday Cameron! (part 1)",
+          "link": "https://tlidman.blogspot.com/2025/07/happy-birthday-cameron-part-1.html",
+          "date": "2025-07-20T01:17:00+00:00",
+          "excerpt": "There is an upcoming conference celebrating Cameron Gordon's 80th birthday.&nbsp; Cameron has had a big&nbsp;influence on my career (both directly and through his mathematics), so I wanted to write some posts giving quick summaries of his influential work.&nbsp; These will be short samples instead of giving full details on anything.&nbsp; This post was inspired by a comment of Josh Wang. I thought it might be kind of cliche to start with the most famous results, like the Knot Complement Theorem, so I'll instead start with&nbsp;one of my personal&nbsp;favorites: \"Only integral surgeries can yield reducible manifolds\" by Gordon-Luecke.&nbsp; While the title is the result, we'll see some more background and at the end, I'll give a really nice application to the unknotting number of knots.&nbsp;&nbsp; First, we need to have a little chat about Dehn surgeries.&nbsp; (As an aside, Cameron is also a historian of topology.&nbsp; Since Dehn came up, I'll point out Cameron wrote a historical article on Dehn's work in topology.)&nbsp; Given a knot $K$ in the three-sphere, we can construct $p/q$-Dehn surgery, $S^3_{p/q}(K)$, which means to remove a tubular neighborhood of $K$ and reglue so that the meridian of the tubular neighborhood gets sent to a curve on…"
+        },
+        {
+          "title": "Expert in a Dying Field",
+          "link": "https://tlidman.blogspot.com/2025/07/expert-in-dying-field.html",
+          "date": "2025-07-13T04:07:00+00:00",
+          "excerpt": "I don't necessarily think the various areas I discuss below are more or less important than the others, just what I view as their popularity.&nbsp; Others likely have a different view.&nbsp; Recently, I was listening to The Beths' \"Expert in a Dying Field\".&nbsp; It's a break-up song about all the minutia you learn about a person which no longer feels relevant when the relationship ends.&nbsp; (Don't worry, I'm not going through a breakup/angst phase.&nbsp; I just like the song.)&nbsp; When I listen to it, I often times think about Heegaard Floer homology.&nbsp;&nbsp; Heegaard Floer homology, developed by Ozsvath and Szabo, exploded in the early 2000s.&nbsp; It seemed to pack most of the punch of gauge theory while being super computable.&nbsp; When I started grad school there was this incredible flurry of activity, both in theory building (e.g. bordered Floer homology) and applications (e.g. structure of the knot concordance group, classifying fillable contact structures).&nbsp; Hot fields often have very material and visible impacts: there were lots of Heegaard Floer homology postdocs, a ton of papers went into good journals, people got desirable jobs and competitive grants, etc.&nbsp; During most of this flurry there was a lot less activity in closely related…"
+        }
+      ]
+    },
+    {
+      "name": "The n-Category Café",
+      "author": "John Baez, Mike Shulman, and others",
+      "url": "https://golem.ph.utexas.edu/category/",
+      "topics": [
+        "category theory",
+        "mathematical physics",
+        "homotopy type theory"
+      ],
+      "posts": [
+        {
+          "title": "Three Generations in E7",
+          "link": "https://golem.ph.utexas.edu/category/2026/08/three_generations_in_e7.html",
+          "date": "2026-08-17T15:18:37+00:00",
+          "excerpt": "How you can fit the Lie algebra of the Standard Model gauge group and its representation on three generations of fermions into the Lie algebra of E7."
+        },
+        {
+          "title": "Octonions and the Standard Model (Part 15)",
+          "link": "https://golem.ph.utexas.edu/category/2026/07/octonions_and_the_standard_mod_14.html",
+          "date": "2026-07-18T17:56:16+00:00",
+          "excerpt": "John Baez, Endre Bokor and Latham Boyle have a new paper which gets at the Standard Model gauge group and its representation on one generation of fermions starting from a Jordan triple that consists of pairs of bioctonions."
+        },
+        {
+          "title": "Octonions and the Standard Model (Part 14)",
+          "link": "https://golem.ph.utexas.edu/category/2026/06/octonions_and_the_standard_mod_13.html",
+          "date": "2026-06-13T01:00:00+00:00",
+          "excerpt": "A new characterization of the Standard Model gauge group as the group of symmetries of an octonionic qutrit that restrict to act as unitary operators on an ordinary qutrit and, within that, a qubit."
+        },
+        {
+          "title": "A New Blog",
+          "link": "https://golem.ph.utexas.edu/category/2026/06/a_new_blog.html",
+          "date": "2026-06-02T19:34:52+00:00",
+          "excerpt": "Readers may have noticed that I haven't been very active here for a while. That isn't because I haven't felt the \"blogging urge\", but because I felt that the things I want to blog about right now wouldn't be..."
+        },
+        {
+          "title": "Quantum Mechanics of the Inverse Cube Force Law",
+          "link": "https://golem.ph.utexas.edu/category/2026/04/the_quantum_mechanics_of_the_i.html",
+          "date": "2026-04-29T23:43:00+00:00",
+          "excerpt": "In the last episode of my column in Notices of the American Mathematical Society, we looked at a particle moving in an attractive central force whose strength is proportional to the inverse cube of the distance from the origin...."
+        },
+        {
+          "title": "Geometry and the Exceptional Jordan Algebra",
+          "link": "https://golem.ph.utexas.edu/category/2026/03/geometry_and_the_exceptional_j.html",
+          "date": "2026-03-28T00:44:54+00:00",
+          "excerpt": "Slides for a talk on features of the octonionic projective plane."
+        },
+        {
+          "title": "The Agent That Doesn't Know Itself",
+          "link": "https://golem.ph.utexas.edu/category/2026/03/the_agent_that_doesnt_know_its.html",
+          "date": "2026-03-20T22:39:58+00:00",
+          "excerpt": "A large language model has very little self-awareness. But it is easy to give it some rudimentary but useful forms of self-awareness using the \"plumbing\" language."
+        },
+        {
+          "title": "A Typed Language for Agent Coordination",
+          "link": "https://golem.ph.utexas.edu/category/2026/03/a_typed_language_for_agent_coordination.html",
+          "date": "2026-03-11T22:59:53+00:00",
+          "excerpt": "A category-theoretic approach to \"agent frameworks\": that is, frameworks for coordinating \"agents\" that are large language models."
+        },
+        {
+          "title": "The Univalence Principle",
+          "link": "https://golem.ph.utexas.edu/category/2026/02/the_univalence_principle.html",
+          "date": "2026-02-11T02:26:50+00:00",
+          "excerpt": "Making precise the idea that equivalent structures are indistinguishable."
+        },
+        {
+          "title": "Categorifying Riemann's Functional Equation",
+          "link": "https://golem.ph.utexas.edu/category/2026/01/categorifying_riemanns_functio.html",
+          "date": "2026-01-26T00:19:49+00:00",
+          "excerpt": "David Jaz Myers has some thoughts about Riemann's functional equation for the zeta function."
+        }
+      ]
+    },
+    {
+      "name": "Combinatorics and more",
+      "author": "Gil Kalai",
+      "url": "https://gilkalai.wordpress.com/",
+      "topics": [
+        "combinatorics",
+        "convex polytopes",
+        "geometry"
+      ],
+      "posts": [
+        {
+          "title": "Test Your Intuition 59 :  The Conclave Process",
+          "link": "https://gilkalai.wordpress.com/2026/08/15/test-your-intuition-59-the-conclave-process/",
+          "date": "2026-08-15T18:02:54+00:00",
+          "excerpt": "&#160; When the papacy becomes vacant, a new pope is elected through a procedure known as the conclave. Cardinal-electors from around the world gather in the Sistine Chapel and vote in successive rounds. In each round, every elector casts one &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "Snapshots from ICM2026",
+          "link": "https://gilkalai.wordpress.com/2026/08/06/snapshots-from-icm2026/",
+          "date": "2026-08-06T14:34:11+00:00",
+          "excerpt": "ICM2026 in Philadelphia was, for me, a celebration of mathematics and people. I met many friends and colleagues, as well as several mathematical ideas and results. The nature of these meetings is that they are abrupt and random. (Some people &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "ICM 2026: A Magical Saturday Afternoon with Park, Braden and Proudfoot, and Meka",
+          "link": "https://gilkalai.wordpress.com/2026/08/01/icm-2026-a-magical-saturday-afternoon-with-park-braden-and-proudfoot-and-meka/",
+          "date": "2026-08-01T18:09:53+00:00",
+          "excerpt": "Saturday afternoon, July 25, was quite magical for me: all three beautiful talks were closely related to my interests and to my own work. Here is a brief personal description of the lectures, with links to the slides and papers, &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "Various News Items",
+          "link": "https://gilkalai.wordpress.com/2026/07/23/various-news-items/",
+          "date": "2026-07-23T12:08:48+00:00",
+          "excerpt": "ICM 2026 starts today in Philadelphia; ICM 2030 will be in Glasgow I am now in Philadelphia after a two-day meeting in New York of the General Assembly of the IMU (International Mathematical Union). Among its many activities, the IMU &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "Micha A. Perles 90th Birthday Meeting",
+          "link": "https://gilkalai.wordpress.com/2026/07/16/micha-a-perles-90th-birthday-meeting/",
+          "date": "2026-07-16T11:27:05+00:00",
+          "excerpt": "Last Monday we had an afternoon session of the Annual Meeting of the Israeli Mathematical Society celebrating Micha Perles’ 90th birthday. The speakers were Nati Linial, me, Noga Alon, Ron Adin, and Rom Pinchasi. There was a very nice attendance &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "The Ramanujan Challenge for AI",
+          "link": "https://gilkalai.wordpress.com/2026/07/02/the-ramanujan-challenge-for-ai/",
+          "date": "2026-07-02T20:49:34+00:00",
+          "excerpt": "The Ramanujan challenge Ido Kaminer shared with me the following information about The Ramanujan Challenge for AI, and I am happy to share it with the readers of this blog. The challenge page is at ramanujanmachine.com/ramanujan-challenge; Here is the The &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "Matching in NC and Local Events",
+          "link": "https://gilkalai.wordpress.com/2026/06/22/matching-in-nc-and-local-events/",
+          "date": "2026-06-22T07:39:35+00:00",
+          "excerpt": "Matching is in NC Matching theory is one of the richest gold mines of ideas and results in mathematics, computer science, and beyond. Recently, Abhranil Chatterjee, Sumanta Ghosh, Rohit Gurjar, Roshan Raj, and Thomas Thierauf proved that bipartite matching is &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "A sensational Ramsey breakthrough by Domagoj Bradač (reblogged from Sam Mattheus’ blog)",
+          "link": "https://gilkalai.wordpress.com/2026/06/18/a-sensational-ramsey-breakthrough-by-domagoj-bradac-reblogged-from-sam-mattheus-blog/",
+          "date": "2026-06-18T14:35:27+00:00",
+          "excerpt": "Gil&#8217;s comment: A great result and a beautiful blog post about it. (I thank Nati Linial and Yuval Wigderson who told me about it.) Here is a blog post about the breakthrough on computational complexity."
+        },
+        {
+          "title": "Three Interviews",
+          "link": "https://gilkalai.wordpress.com/2026/06/06/three-interviews/",
+          "date": "2026-06-06T17:15:52+00:00",
+          "excerpt": "My interview in the Israeli Academy interview series Interviewer: Alex Lubotzky Top two pictures, taken from the video. Right: my parents with my sister and me, around 1958. Left: Micha Perles carefully checking the proof of my main thesis result &#8230; Continue reading &#8594;"
+        },
+        {
+          "title": "Amazing: Erdős’ Unit Distance Problem was Disproved! It was achieved by AI!",
+          "link": "https://gilkalai.wordpress.com/2026/05/21/amazing-erdos-unit-distance-problem-was-disproved-it-was-achieved-by-ai/",
+          "date": "2026-05-20T23:01:57+00:00",
+          "excerpt": "Paul Erdős&#8217;s, in his 1946 paper published in the American Mathematical Monthly, posed two general questions about the distribution of distances determined by a finite set of points in a metric space. 1. Unit Distance Problem: At most how many &#8230; Continue reading &#8594;"
+        }
+      ]
+    }
+  ]
+}
